@@ -50,12 +50,12 @@ let typingRunId = 0;
 const FINAL_LETTER_CONTENT = {
   salutation: "Happy New Year, My Favorite Person!",
   para1:
-    "Terima kasih sudah hadir dan menemani perjalanan sepanjang tahun 2026 ini. Setiap langkah, cerita sederhana, dan tawa yang terbagi membuat tahun ini terasa jauh lebih hangat dan berarti.",
+    "Happy New Year, kraus kraus nyamnyam! Can't believe we're entering another year together. I'm really glad to have you in my life, and I hope you know how much you mean to me. Having you around makes even the simplest days feel a little more special.",
   para2:
-    "Dari momen pertama yang manis sampai hari-hari paling spontan dan tak terduga, semua kenangan kecil itu selalu punya tempat istimewa. Terima kasih untuk hal-hal kecil, perhatian tulus, dan kesabaran yang selalu bikin nyaman.",
+    "I hope this year brings you lots of happiness, new opportunities, and everything you've been wishing for. I hope we get to make more memories, share more laughs, and experience many more things together.",
   para3:
-    "Untuk tahun 2027, semoga selalu dipenuhi kesehatan, kebahagiaan, hal-hal baik, dan mimpi yang satu per satu terwujud. Mari kita buka lembaran baru ini dengan senyum dan cerita yang lebih indah lagi.",
-  signature: "Always yours",
+    "No matter what this year brings, I'm happy that I get to have you by my side. Here's to another year of us, my sweet boyyyy",
+  signature: "jui",
 };
 
 // ===== BACKGROUND MUSIC: FADE IN & FADE OUT =====
